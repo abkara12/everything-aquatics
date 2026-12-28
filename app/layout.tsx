@@ -3,11 +3,11 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: {
-    default: "Northside Qurbani",
-    template: "%s | Northside Qurbani",
+    default: "Everything Aquatics",
+    template: "%s | Everything Aquatics",
   },
-  description: "Northside Qurbani",
-  applicationName: "Northside Qurbani",
+  description: "Everything Aquatics",
+  applicationName: "Everything Aquatics",
   manifest: "/manifest.webmanifest",
 
   icons: {

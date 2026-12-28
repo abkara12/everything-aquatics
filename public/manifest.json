@@ -1,7 +1,7 @@
 {
-  "name": "Northside Qurbani",
-  "short_name": "Northside",
-  "description": "Northside Qurbani booking and order tracking system.",
+  "name": "Everything Aquatics",
+  "short_name": "Everything Aquatics",
+  "description": "Everything Aquatics booking and order tracking system.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
